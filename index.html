@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Privacy Policy · 小堡垒</title>
+<style>* { box-sizing: border-box }
+:root {
+  --ink: #182e28;
+  --green: #176145;
+  --line: #dce3db;
+  background: #fdfdf9;
+  color: var(--ink);
+  font: 100%/1.68 system-ui, -apple-system, sans-serif;
+  overflow-wrap: anywhere;
+}
+body, h1, h2, p, address { margin: 0 }
+.wrap { width: min(68rem, 90%); margin: auto }
+a { color: var(--green); text-underline-offset: .22em }
+a:focus-visible { outline: 3px solid #bc621a; outline-offset: .2rem }
+header { background: #173e32; color: #fff }
+.bar, strong, .bar nav, .info { display: flex; align-items: center; flex-wrap: wrap }
+.bar { justify-content: space-between; gap: .75rem 2rem; padding-block: 1.15rem }
+strong { gap: .7rem; font-size: 1.3rem; letter-spacing: .05em }
+.bar nav { gap: .35rem 1.15rem }
+.bar a { font-size: .95rem; color: #f4f9f0; text-decoration: none; padding-block: .4rem }
+.bar [aria-current], .bar a:hover { color: #ffd291; text-decoration: underline; text-decoration-thickness: 2px }
+.intro { padding: clamp(2rem, 5vw, 4rem) 0 2rem; border-bottom: 1px solid var(--line) }
+h1 { font-size: clamp(2.15rem, 5vw, 3.65rem); line-height: 1.17; letter-spacing: -.035em }
+.info { gap: .3rem 1.5rem; margin-top: 1.15rem; font-size: .97rem; color: #495e56 }
+.reading { display: grid; grid-template-columns: minmax(13rem, 1fr) minmax(0, 3fr); gap: 6%; padding: 2.2rem 0 5rem }
+.reading nav { align-self: start; position: sticky; top: 1rem; max-height: calc(100vh - 2rem); overflow: auto; border-left: 3px solid #cedbcd }
+.reading nav a { display: block; padding: .4rem 1.05rem; line-height: 1.45; text-decoration: none }
+.reading nav a:is(:hover,:focus-visible) { background: #ecf2e9; text-decoration: underline; outline-offset: -3px }
+article { max-width: 44rem; font-size: 1.065rem }
+section { scroll-margin-top: 1.8rem }
+section + section { border-top: 1px solid var(--line); margin-top: 2rem; padding-top: 2rem }
+h2 { font-size: 1.42rem; line-height: 1.35; letter-spacing: -.018em }
+:target h2 { color: var(--green); text-decoration: underline #ecad58 .12em; text-underline-offset: .23em }
+p, address { margin-top: .85rem; color: #32433e }
+address { font-style: normal; font-weight: 600 }
+@media(max-width: 48rem) {
+  .reading { display: block; padding-top: 1.5rem }
+  .reading nav { display: none }
+  .bar nav { display: grid; grid-template-columns: repeat(3, 1fr); width: 100%; gap: .15rem .6rem }
+  .bar { padding-block: .9rem }
+  .intro { padding-bottom: 1.4rem }
+  .info { display: grid }
+  article { font-size: 1rem }
+}
+@media print {
+  nav, .bar nav { display: none }
+  .reading { display: block }
+  header { background: none; color: var(--ink) }
+  h2 { break-after: avoid }
+}
+</style>
+</head>
+<body>
+<header><div class="wrap bar">
+<strong><svg width="34" height="36" viewBox="0 0 34 36" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round">
+<path d="M17 14V3h10l-3 4 3 4H17" fill="#f0ac55"/>
+<path d="M4 14h6v5h4v-5h6v5h4v-5h6v8l-2 2 2 9H4l2-9-2-2zM14 33v-4a3 3 0 0 1 6 0v4"/></svg>小堡垒</strong>
+<nav aria-label="Language"><a href="index.html" hreflang="en" lang="en" aria-current="page">English</a><a href="fr.html" hreflang="fr" lang="fr">Français</a><a href="ja.html" hreflang="ja" lang="ja">日本語</a><a href="ko.html" hreflang="ko" lang="ko">한국어</a><a href="zh-Hans.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a><a href="zh-Hant.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></nav>
+</div></header>
+<main class="wrap">
+<div class="intro"><h1>Privacy Policy</h1>
+<div class="info"><span>Last updated <time>2026-12-16</time></span><span>Developer · Tianlin Wang</span><a href="mailto:support@tianlin.me">support@tianlin.me</a></div></div>
+<div class="reading"><nav aria-label="Privacy Policy"><a href="#guest">Playing as a guest</a><a href="#device">On your device</a><a href="#account">Apple sign-in and cloud saves</a><a href="#replays">Public scores and replays</a><a href="#purchases">Purchases</a><a href="#feedback">Feedback and diagnostics</a><a href="#providers">Network and service providers</a><a href="#retention">Retention</a><a href="#deletion">Signing out and deleting your account</a><a href="#contact">Your choices and contact</a></nav>
+<article><section id="guest"><h2>Playing as a guest</h2><p>You can play without an account. Progress stays on this device until you sign in and sync. Guests can view the leaderboard, download replays and send feedback. The game may send error reports even when you play as a guest.</p></section><section id="device"><h2>On your device</h2><p>The game saves progress, items, appearance and sound settings locally. To limit rating prompts, it stores the number of requests and the time of the last request on this device. We do not receive these records or learn how you rated the game from the prompt.</p></section><section id="account"><h2>Apple sign-in and cloud saves</h2><p>We use the account identifier Apple supplies to create your game account and assign a player number. We keep sign-in credentials in the device Keychain and use server sessions to verify access. When signed in, your progress and inventory sync with our server. The game may back up unsynced progress locally before restoring a cloud save.</p></section><section id="replays"><h2>Public scores and replays</h2><p>Syncing after sign-in automatically submits qualifying Endless runs, including eligible runs played as a guest. Anyone viewing the board can see your player number, difficulty and survival time and replay the run in a split-screen challenge.</p><p>A replay contains starting stats, appearance, random seeds for enemies and cards, battle actions and health changes. It expires 48 hours after the server first saves it. The board resets daily, so a replay may remain available after the board changes.</p></section><section id="purchases"><h2>Purchases</h2><p>Apple handles payments. We send Apple a game account reference to match purchases. We verify signed transactions and store the transaction ID, product, diamond amount, account reference and time to deliver items, prevent duplicate grants and resolve order issues. We do not receive your card number.</p></section><section id="feedback"><h2>Feedback and diagnostics</h2><p>If you send feedback, we save the text and submission time to investigate problems. Please leave out passwords, payment details and other sensitive information.</p><p>When errors occur, the game may automatically send the game version, device model, operating system, error codes, affected service, response status and available program stack information. We use these reports for troubleshooting. Feedback and reports may be linked to your account when signed in.</p></section><section id="providers"><h2>Network and service providers</h2><p>We host the game server, database and backups on Alibaba Cloud in South Korea. When you use online features, your data may be sent to South Korea. The server processes your IP address to handle connections and limit excessive requests. The game connects over HTTPS. You can read this policy in the game offline. When you visit the online policy on GitHub Pages, GitHub logs and stores your IP address for security.</p><p>We use Apple for sign-in and purchases. This version does not show third-party ads, sell personal information or track you across other companies’ apps and websites.</p></section><section id="retention"><h2>Retention</h2><p>We keep account, cloud save and game order records while your account exists. Linked feedback and diagnostics are removed when the account is deleted. Guest submissions have no account link and no automatic expiry. We cannot locate them through account deletion alone. If you need help finding a submission, give its approximate date and subject.</p></section><section id="deletion"><h2>Signing out and deleting your account</h2><p>Signing out keeps local progress. Uninstalling does not delete your account. To delete it, sign in, open Settings, select Delete Account and confirm with the same Apple Account. This removes your game progress, diamonds and pass benefits.</p><p>After successful deletion we revoke Apple sign-in access and remove the game account, sessions, cloud save, scores, replays, linked feedback, diagnostics and game order records. We clear progress and recovery copies on this device. Preferences and copies on other devices may remain. Apple manages its own transaction records.</p></section><section id="contact"><h2>Your choices and contact</h2><p>We use account data to provide the services you request, purchase details to fulfil orders and technical data to keep the game working securely. If you do not sign in, cloud saves, score submission and purchases are unavailable. Withdrawing consent does not affect earlier processing.</p><p>To request access, correction or deletion, withdraw consent where applicable, or raise a concern, use Settings, then Feedback. Parents and guardians can use the same channel about a child’s information. We may need to verify your identity. Never send a password or verification code. You can also email us at the address below.</p><p>This policy applies to the game identified above. Check the date when reviewing changes. Depending on where you live, you may also contact your local privacy authority.</p></section><address><a href="mailto:support@tianlin.me">support@tianlin.me</a></address></article></div>
+</main>
+</body></html>

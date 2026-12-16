@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>プライバシーポリシー · 小堡垒</title>
+<style>* { box-sizing: border-box }
+:root {
+  --ink: #182e28;
+  --green: #176145;
+  --line: #dce3db;
+  background: #fdfdf9;
+  color: var(--ink);
+  font: 100%/1.68 system-ui, -apple-system, sans-serif;
+  overflow-wrap: anywhere;
+}
+body, h1, h2, p, address { margin: 0 }
+.wrap { width: min(68rem, 90%); margin: auto }
+a { color: var(--green); text-underline-offset: .22em }
+a:focus-visible { outline: 3px solid #bc621a; outline-offset: .2rem }
+header { background: #173e32; color: #fff }
+.bar, strong, .bar nav, .info { display: flex; align-items: center; flex-wrap: wrap }
+.bar { justify-content: space-between; gap: .75rem 2rem; padding-block: 1.15rem }
+strong { gap: .7rem; font-size: 1.3rem; letter-spacing: .05em }
+.bar nav { gap: .35rem 1.15rem }
+.bar a { font-size: .95rem; color: #f4f9f0; text-decoration: none; padding-block: .4rem }
+.bar [aria-current], .bar a:hover { color: #ffd291; text-decoration: underline; text-decoration-thickness: 2px }
+.intro { padding: clamp(2rem, 5vw, 4rem) 0 2rem; border-bottom: 1px solid var(--line) }
+h1 { font-size: clamp(2.15rem, 5vw, 3.65rem); line-height: 1.17; letter-spacing: -.035em }
+.info { gap: .3rem 1.5rem; margin-top: 1.15rem; font-size: .97rem; color: #495e56 }
+.reading { display: grid; grid-template-columns: minmax(13rem, 1fr) minmax(0, 3fr); gap: 6%; padding: 2.2rem 0 5rem }
+.reading nav { align-self: start; position: sticky; top: 1rem; max-height: calc(100vh - 2rem); overflow: auto; border-left: 3px solid #cedbcd }
+.reading nav a { display: block; padding: .4rem 1.05rem; line-height: 1.45; text-decoration: none }
+.reading nav a:is(:hover,:focus-visible) { background: #ecf2e9; text-decoration: underline; outline-offset: -3px }
+article { max-width: 44rem; font-size: 1.065rem }
+section { scroll-margin-top: 1.8rem }
+section + section { border-top: 1px solid var(--line); margin-top: 2rem; padding-top: 2rem }
+h2 { font-size: 1.42rem; line-height: 1.35; letter-spacing: -.018em }
+:target h2 { color: var(--green); text-decoration: underline #ecad58 .12em; text-underline-offset: .23em }
+p, address { margin-top: .85rem; color: #32433e }
+address { font-style: normal; font-weight: 600 }
+@media(max-width: 48rem) {
+  .reading { display: block; padding-top: 1.5rem }
+  .reading nav { display: none }
+  .bar nav { display: grid; grid-template-columns: repeat(3, 1fr); width: 100%; gap: .15rem .6rem }
+  .bar { padding-block: .9rem }
+  .intro { padding-bottom: 1.4rem }
+  .info { display: grid }
+  article { font-size: 1rem }
+}
+@media print {
+  nav, .bar nav { display: none }
+  .reading { display: block }
+  header { background: none; color: var(--ink) }
+  h2 { break-after: avoid }
+}
+</style>
+</head>
+<body>
+<header><div class="wrap bar">
+<strong><svg width="34" height="36" viewBox="0 0 34 36" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round">
+<path d="M17 14V3h10l-3 4 3 4H17" fill="#f0ac55"/>
+<path d="M4 14h6v5h4v-5h6v5h4v-5h6v8l-2 2 2 9H4l2-9-2-2zM14 33v-4a3 3 0 0 1 6 0v4"/></svg>小堡垒</strong>
+<nav aria-label="Language"><a href="index.html" hreflang="en" lang="en">English</a><a href="fr.html" hreflang="fr" lang="fr">Français</a><a href="ja.html" hreflang="ja" lang="ja" aria-current="page">日本語</a><a href="ko.html" hreflang="ko" lang="ko">한국어</a><a href="zh-Hans.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a><a href="zh-Hant.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></nav>
+</div></header>
+<main class="wrap">
+<div class="intro"><h1>プライバシーポリシー</h1>
+<div class="info"><span>最終更新日 <time>2026-12-16</time></span><span>デベロッパ · Tianlin Wang</span><a href="mailto:support@tianlin.me">support@tianlin.me</a></div></div>
+<div class="reading"><nav aria-label="プライバシーポリシー"><a href="#guest">ゲストでプレイする場合</a><a href="#device">端末に保存する情報</a><a href="#account">Appleでのサインインとクラウドセーブ</a><a href="#replays">ランキングとリプレイの公開</a><a href="#purchases">購入</a><a href="#feedback">フィードバックと診断情報</a><a href="#providers">通信とサービス提供者</a><a href="#retention">保存期間</a><a href="#deletion">サインアウトとアカウントの削除</a><a href="#contact">お手続きとお問い合わせ</a></nav>
+<article><section id="guest"><h2>ゲストでプレイする場合</h2><p>アカウントがなくてもプレイできます。サインインして同期するまで、進行状況はこの端末に保存されます。ゲストでもランキングの閲覧、リプレイのダウンロード、フィードバックの送信ができます。ゲストでプレイ中も、ゲームがエラー報告を送信することがあります。</p></section><section id="device"><h2>端末に保存する情報</h2><p>ゲームの進行状況、アイテム、外観、サウンド設定を端末に保存します。評価のお願いが頻繁に表示されないよう、システムに表示をリクエストした回数と直近のリクエスト日時も端末に記録します。これらの記録は運営者に送信されず、評価画面で何点を付けたかも運営者にはわかりません。</p></section><section id="account"><h2>Appleでのサインインとクラウドセーブ</h2><p>Appleから提供されるアカウント識別子を使ってゲームアカウントを作成し、プレイヤー番号を割り当てます。サインイン情報は端末のキーチェーンに保存し、サーバー上のセッションを使ってアクセス権を確認します。サインイン中は進行状況や所持アイテムをサーバーと同期します。クラウドセーブを復元する前に、未同期の進行状況を端末にバックアップすることがあります。</p></section><section id="replays"><h2>ランキングとリプレイの公開</h2><p>サインイン後に同期すると、ランキングの条件を満たすエンドレスモードのプレイ記録が自動送信されます。ゲストでプレイした記録も対象です。ランキングの閲覧者は誰でも、プレイヤー番号、難易度、生存時間を確認し、画面分割チャレンジでそのプレイを再生できます。</p><p>リプレイには開始時の能力値、外観、敵の出現やカードの抽選に使う乱数のシード値、戦闘中の操作、HPの変化が含まれます。リプレイの有効期限はサーバーに初めて保存されてから48時間です。ランキングは毎日リセットされるため、更新後もリプレイを再生できる場合があります。</p></section><section id="purchases"><h2>購入</h2><p>決済はAppleが処理します。購入内容とゲームアカウントを照合するため、アカウントに対応する識別子をAppleに送信します。商品の付与、重複付与の防止、注文に関する問題の解決のため、署名付きの取引情報を検証し、取引ID、商品、ダイヤの数、アカウント識別子、記録日時を保存します。運営者がカード番号を受け取ることはありません。</p></section><section id="feedback"><h2>フィードバックと診断情報</h2><p>フィードバックを送信すると、問題の調査のために本文と送信日時を保存します。パスワード、決済情報などの機密情報は入力しないでください。</p><p>エラー発生時に、ゲームのバージョン、端末の機種、OS、エラーコード、該当するサービス、応答ステータス、取得できたプログラムの呼び出し履歴を自動送信することがあります。これらの報告は不具合の調査に使用します。サインイン中はフィードバックやエラー報告がアカウントに紐づく場合があります。</p></section><section id="providers"><h2>通信とサービス提供者</h2><p>ゲームサーバー、データベース、バックアップには韓国の Alibaba Cloud を使用しています。オンライン機能の利用時には、データが韓国へ送信される場合があります。サーバーは接続の処理と過剰なリクエストの制限のために、接続元の IP アドレスを使用します。ゲームの通信には HTTPS を使用します。本ポリシーはゲーム内でオフラインでも読めます。GitHub Pages のウェブ版を開くと、セキュリティのために GitHub が IP アドレスを記録・保存します。</p><p>サインインと購入にはAppleのサービスを利用します。本バージョンでは、第三者の広告の表示、個人情報の販売、他社のアプリやウェブサイトを横断したトラッキングは行いません。</p></section><section id="retention"><h2>保存期間</h2><p>アカウントがある間は、アカウント情報、クラウドセーブ、ゲーム内の注文記録を保存します。アカウントを削除すると、紐づくフィードバックと診断情報も削除されます。ゲストの送信内容はアカウントに紐づかず、自動削除の期限もありません。アカウントの削除だけでは該当の送信内容を特定できません。特定をご希望の場合は、おおよその送信日と内容をお知らせください。</p></section><section id="deletion"><h2>サインアウトとアカウントの削除</h2><p>サインアウトしても端末に進行状況が残ります。ゲームをアンインストールしてもアカウントは削除されません。削除するには、サインイン後に「設定」で「アカウントを削除」を選び、同じApple Accountで本人確認を行ってください。ゲームの進行状況、ダイヤ、パスの特典が失われます。</p><p>削除が完了すると、Appleでのサインイン連携が解除され、ゲームアカウント、セッション、クラウドセーブ、ランキングの成績、リプレイ、紐づくフィードバックと診断情報、ゲーム内の注文記録が削除されます。この端末の進行状況と復元用のコピーも削除します。設定や他の端末にあるコピーは残る場合があります。Apple側の取引記録はAppleが管理します。</p></section><section id="contact"><h2>お手続きとお問い合わせ</h2><p>ご希望のサービスの提供にアカウント情報を、注文の処理に購入情報を、ゲームの安定した安全な運営に技術情報を使用します。サインインしない場合、クラウドセーブ、スコアの送信、購入は利用できません。同意の撤回は、それ以前の処理には影響しません。</p><p>個人情報の開示、訂正、削除のご請求、該当する場合の同意の撤回、その他のご相談は「設定」の「フィードバック」からお送りください。保護者の方も、お子様の情報について同じ窓口をご利用いただけます。本人確認をお願いする場合があります。パスワードや確認コードは送信しないでください。下記のメールアドレスからもお問い合わせいただけます。</p><p>本ポリシーは上記のゲームに適用されます。変更内容を確認する際は最終更新日をご覧ください。お住まいの地域によっては、現地の個人情報保護機関にもご相談いただけます。</p></section><address><a href="mailto:support@tianlin.me">support@tianlin.me</a></address></article></div>
+</main>
+</body></html>
